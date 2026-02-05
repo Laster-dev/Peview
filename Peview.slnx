@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Peview/Peview.vcxproj" Id="3615347a-b3f9-4e04-949e-54f227e9a53a" />
+</Solution>
